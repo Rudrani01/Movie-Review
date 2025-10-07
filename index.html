@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mixed Movie Reviews</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🎬 Movie Reviews: Bollywood & Hollywood</h1>
+  <p class="tagline">Discover, review & share your thoughts on your favorite movies 🌟</p>
+
+  <div class="container">
+
+    <!-- Bollywood Movies -->
+    <div class="movie" id="movie1">
+      <img src="images/sholay.jpg" alt="Sholay">
+      <div class="details">
+        <h2>Sholay</h2>
+        <p>Classic action-adventure about friendship and revenge.</p>
+        <textarea placeholder="Write your review…"></textarea>
+        <button onclick="addReview('movie1')">Submit</button>
+        <div class="reviews" id="reviews-movie1"></div>
+      </div>
+    </div>
+
+    <div class="movie" id="movie2">
+      <img src="images/ddlj.jpg" alt="DDLJ">
+      <div class="details">
+        <h2>Dilwale Dulhania Le Jayenge</h2>
+        <p>Romantic drama about love across cultures and family values.</p>
+        <textarea placeholder="Write your review…"></textarea>
+        <button onclick="addReview('movie2')">Submit</button>
+        <div class="reviews" id="reviews-movie2"></div>
+      </div>
+    </div>
+
+    <div class="movie" id="movie3">
+      <img src="images/3idiots.jpg" alt="3 Idiots">
+      <div class="details">
+        <h2>3 Idiots</h2>
+        <p>Comedy-drama following three friends navigating college life and pressure.</p>
+        <textarea placeholder="Write your review…"></textarea>
+        <button onclick="addReview('movie3')">Submit</button>
+        <div class="reviews" id="reviews-movie3"></div>
+      </div>
+    </div>
+
+    <div class="movie" id="movie4">
+      <img src="images/znmd.jpg" alt="Zindagi Na Milegi Dobara">
+      <div class="details">
+        <h2>Zindagi Na Milegi Dobara</h2>
+        <p>A road-trip film about friendship, adventure, and self-discovery.</p>
+        <textarea placeholder="Write your review…"></textarea>
+        <button onclick="addReview('movie4')">Submit</button>
+        <div class="reviews" id="reviews-movie4"></div>
+      </div>
+    </div>
+
+    <!-- Hollywood Movies -->
+    <div class="movie" id="movie5">
+      <img src="images/inception.jpg" alt="Inception">
+      <div class="details">
+        <h2>Inception</h2>
+        <p>A thief enters dreams to steal secrets and faces a mind-bending challenge.</p>
+        <textarea placeholder="Write your review…"></textarea>
+        <button onclick="addReview('movie5')">Submit</button>
+        <div class="reviews" id="reviews-movie5"></div>
+      </div>
+    </div>
+
+    <div class="movie" id="movie6">
+      <img src="images/avengers.jpg" alt="Avengers">
+      <div class="details">
+        <h2>Avengers</h2>
+        <p>Earth's mightiest heroes unite to stop Loki and save the world.</p>
+        <textarea placeholder="Write your review…"></textarea>
+        <button onclick="addReview('movie6')">Submit</button>
+        <div class="reviews" id="reviews-movie6"></div>
+      </div>
+    </div>
+
+    <div class="movie" id="movie7">
+      <img src="images/coco.jpg" alt="Coco">
+      <div class="details">
+        <h2>Coco</h2>
+        <p>A boy enters the Land of the Dead to pursue his dream of becoming a musician.</p>
+        <textarea placeholder="Write your review…"></textarea>
+        <button onclick="addReview('movie7')">Submit</button>
+        <div class="reviews" id="reviews-movie7"></div>
+      </div>
+    </div>
+
+    <div class="movie" id="movie8">
+      <img src="images/joker.jpg" alt="Joker">
+      <div class="details">
+        <h2>Joker</h2>
+        <p>The origin story of the infamous DC villain, exploring chaos and society.</p>
+        <textarea placeholder="Write your review…"></textarea>
+        <button onclick="addReview('movie8')">Submit</button>
+        <div class="reviews" id="reviews-movie8"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
